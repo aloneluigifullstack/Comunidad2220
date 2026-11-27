@@ -74,6 +74,21 @@ export default function Navbar() {
 
           {/* REDES SOCIALES */}
           <div className="nav-redes">
+            {/* DONACIONES PAYPAL */}
+            <a
+              href="https://paypal.me/rivan1690"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nav-donaciones"
+              aria-label="Donaciones PayPal"
+              title="Apoya nuestra comunidad"
+            >
+              <img
+                src={`${import.meta.env.BASE_URL}images/donar_p.svg`}
+                alt="Donar"
+              />
+            </a>
+
             <a
               href="https://www.facebook.com/BandaComunidad"
               target="_blank"

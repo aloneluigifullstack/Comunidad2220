@@ -2198,3 +2198,24 @@ button {
     font-size: 22px;
   }
 }
+
+/* DONACIONES ICONO */
+
+.nav-donaciones {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+
+}
+
+.nav-donaciones img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 3px rgba(255, 215, 55, 0.5));
+}
+
