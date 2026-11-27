@@ -41,7 +41,7 @@
   min-height: 420px;
   padding: clamp(32px, 4.5vw, 48px) 7%;
   overflow: hidden;
-  background: var(--ft-blanco);
+  background: url('https://thumbs-us-east-1.myalbum.io/photo/360/4b8a66d9-17ea-49c0-87af-193b4b32b0a8.jpg');
 }
 
 .formacion-fondo {
@@ -565,6 +565,7 @@
     align-items: stretch;
     padding: 0 20px 42px;
   }
+  
 
   .formacion-fondo {
     inset: 180px 0 0;
