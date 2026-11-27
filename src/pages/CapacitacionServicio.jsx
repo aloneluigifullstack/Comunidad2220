@@ -1,5 +1,6 @@
 import "../Capacitacionyservicio.css";
 import { useState, useEffect } from "react";
+import Section2 from "../components/Section2";
 
 import {
   GraduationCap,
@@ -460,6 +461,7 @@ export default function CapacitacionServicio() {
           </a>
         </section>
       </section>
+      <Section2 />
     </main>
   );
 }

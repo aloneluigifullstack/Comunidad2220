@@ -5,6 +5,7 @@ import {
   FaTiktok,
   FaEnvelope,
   FaMapMarkerAlt,
+  FaWhatsapp,
 } from "react-icons/fa";
 
 import { Link } from "react-router-dom";
@@ -74,6 +75,16 @@ export default function Footer() {
               >
                 <FaTiktok />
               </a>
+
+              <a
+                href="https://wa.me/51943044943"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp de Comunidad 2220"
+              >
+                <FaWhatsapp />
+              </a>
+
             </div>
           </div>
 
@@ -99,10 +110,13 @@ export default function Footer() {
 
             <a
               className="footer-contacto"
-              href="mailto:contacto@comunidad2220.com"
+              href="mailto:comunidad2220@gmail.com"
             >
               <FaEnvelope aria-hidden="true" />
               <span>Escríbenos</span>
+            </a>
+            <a href="https://wa.me/51943044943" target="_blank">
+              Contactar por WhatsApp
             </a>
 
             <p className="footer-contacto">
@@ -110,6 +124,21 @@ export default function Footer() {
               <span>Perú</span>
             </p>
           </div>
+           
+           <div className="footer-columna">
+            <h3>Donaciones</h3>
+
+            <a href="https://paypal.me/rivan1690" target="_blank">
+              PayPal
+            </a>
+
+            <p className="footer-contacto">
+              <FaMapMarkerAlt aria-hidden="true" />
+              <span>Perú</span>
+            </p>
+          </div>
+
+
         </div>
 
         {/* COPYRIGHT */}

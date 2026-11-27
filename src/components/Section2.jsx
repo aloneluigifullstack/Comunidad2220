@@ -229,26 +229,7 @@ export default function Section2() {
         </div>
       )}
 
-      <section className="seccion-mision">
-        <div className="mision-contenido">
-          <span>NUESTRA COMUNIDAD</span>
-
-          <h2>
-            Más que una iglesia,
-            <br />
-            <em>una familia</em>
-          </h2>
-
-          <p>
-            Somos una comunidad que crece, sirve y adora. Te invitamos a ser
-            parte de esta historia.
-          </p>
-
-          <a href="#contacto" className="btn-dorado">
-            Conoce nuestra comunidad
-          </a>
-        </div>
-      </section>
+      
     </>
   );
 }

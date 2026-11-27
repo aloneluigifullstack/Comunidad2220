@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import Section2 from "../components/Section2";
 
 import "../FormacionTeologica.css";
 
@@ -314,6 +315,7 @@ export default function FormacionTeologica() {
           </article>
         </div>
       </section>
+      <Section2 />
     </main>
   );
 }

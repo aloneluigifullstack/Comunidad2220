@@ -1,4 +1,5 @@
 import { FaMusic, FaYoutube, FaInstagram } from "react-icons/fa";
+import Section2 from "../components/Section2";
 
 import "../BandaComunidad.css";
 
@@ -129,6 +130,7 @@ export default function BandaComunidad() {
           </a>
         </article>
       </section>
+      <Section2 />
     </main>
   );
 }
