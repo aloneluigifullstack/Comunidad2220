@@ -60,6 +60,92 @@ export default function FormacionTeologica() {
   ];
 
   // =====================================
+  // VIDEOS DE FORMACIÓN TEOLÓGICA
+  // =====================================
+
+  const videosFormacion = [
+    {
+      id: 1,
+      titulo:
+        "¿Los católicos pueden llamarse nuestros hermanos siendo nosotros evangélicos?-APOLOGÉTICA",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/-8P0nUmTrzg",
+    },
+    {
+      id: 2,
+      titulo:
+        "¿QUÉ ES EL ESTUDIO BÍBLICO INDUCTIVO?- HERMENÉUTICA-FT/PROF. ERNESTO",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/EgtfH5OjVB4",
+    },
+    {
+      id: 3,
+      titulo:
+        "LA PREDICACIÓN BÍBLICA TRANSFORMADORA- FT-HOMILÉTICA/ Alex Donelly",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/4i0z22VORGs",
+    },
+    {
+      id: 4,
+      titulo:
+        "INTRODUCCIÓN A LA TEOLOGÍA SISTEMÁTICA-FT/ Asaf O´higgins C",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/YQz6kHS-8Hw",
+    },
+    {
+      id: 5,
+      titulo:
+        "IMPORTANCIA DE LA PREDICACIÓN EXPOSITIVA-FT/ Ps. Nohemias Provincia",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/nK8gvTJmCF4",
+    },
+    {
+      id: 6,
+      titulo:
+        "APOLOGÉTICA: DATOS DE LA RESURRECCIÓN DE CRISTO -Misionero Esteban Johnson",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/lWwjXvw2MKM",
+    },
+    {
+      id: 7,
+      titulo:
+        " Interpretación Bíblica Básica / Ps. Gregorio/ Fundacion Semillas",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/lZCUVC2Sl1Q",
+    },
+    {
+      id: 8,
+      titulo:
+        "ALCANZANDO A LOS NO ALCANZADOS Parte 2/ MISIOLOGIA- ALEJANDRO TABOADA ",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/TprowqLop2s",
+    },
+    {
+      id: 9,
+      titulo:
+        " ¿Hermenéutica Misional?/ Robin Rodríguez P.",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/JQ8E4aVGs_0",
+    },
+    {
+      id: 10,
+      titulo:
+        " Salvación :Gracia y Buenas Obras/ Misionero Esteban Johnson",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/pwgjOAQzKKs",
+    },
+ 
+    /*
+    {
+      id: #,
+      titulo: "Estudios de la Palabra",
+      plataforma: "Facebook",
+      url: "https://www.facebook.com/plugins/video.php?href=URL_CODIFICADA",
+    },
+    */
+  ];
+
+  // =====================================
   // ESTADOS DEL CARRUSEL
   // =====================================
 
@@ -278,6 +364,49 @@ export default function FormacionTeologica() {
               <h3>{grupoActual?.titulo}</h3>
               <p>{grupoActual?.texto}</p>
             </div>
+          </div>
+        </section>
+
+        {/* =====================================
+    SECCIÓN DE VIDEOS
+===================================== */}
+
+        <section className="ft-videos" id="ft-videos">
+          <div className="ft-videos-encabezado">
+            <span>TALLERES VIRTUALES</span>
+
+            <h2>Enseñanzas y formación</h2>
+
+            <p>
+              Accede a nuestras enseñanzas, estudios bíblicos y conferencias
+              para seguir creciendo en el conocimiento de la Palabra de Dios.
+            </p>
+          </div>
+
+          <div className="ft-videos-grid">
+            {videosFormacion.map((video) => (
+              <article className="ft-video-card" key={video.id}>
+                <div className="ft-video-reproductor">
+                  <iframe
+                    src={video.url}
+                    title={video.titulo}
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write;
+            encrypted-media; gyroscope; picture-in-picture;
+            web-share"
+                    allowFullScreen
+                  />
+                </div>
+
+                <div className="ft-video-contenido">
+                  <span className="ft-video-plataforma">
+                    {video.plataforma}
+                  </span>
+
+                  <h3>{video.titulo}</h3>
+                </div>
+              </article>
+            ))}
           </div>
         </section>
 

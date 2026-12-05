@@ -1094,3 +1094,128 @@
     animation: none;
   }
 }
+
+
+/* =========================================
+   VIDEOS - FORMACIÓN TEOLÓGICA
+========================================= */
+
+.ft-videos {
+  width: 103%;
+  padding: 85px 5%;
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(230, 173, 22, 0.10),
+      transparent 40%
+    ),
+    #270303;
+}
+
+.ft-videos-encabezado {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.ft-videos-encabezado span {
+  color: #e6ad16;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.ft-videos-encabezado h2 {
+  color: #fff;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.ft-videos-encabezado p {
+  color: #d0c4c4;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.ft-videos-grid {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.ft-video-card {
+  background: #482719;
+  border: 1px solid rgba(230, 173, 22, 0.2);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.ft-video-card:hover {
+  transform: translateY(-6px);
+  border-color: #e6ad16;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.ft-video-reproductor {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  background: #000;
+}
+
+.ft-video-reproductor iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.ft-video-contenido {
+  padding: 20px;
+}
+
+.ft-video-plataforma {
+  color: #e6ad16;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.ft-video-contenido h3 {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 10px 0 0;
+}
+
+/* TABLETS */
+
+@media (max-width: 991px) {
+  .ft-videos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 576px) {
+  .ft-videos {
+    padding: 60px 18px;
+  }
+
+  .ft-videos-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .ft-video-contenido {
+    padding: 16px;
+  }
+}
