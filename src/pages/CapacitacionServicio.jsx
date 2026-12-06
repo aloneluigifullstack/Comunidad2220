@@ -135,13 +135,15 @@ export default function CapacitacionServicio() {
     },
     {
       id: 3,
-      titulo: "Organizacion Misionera: Sport Friends y Misioneros FC: Tito Braga",
+      titulo:
+        "Organizacion Misionera: Sport Friends y Misioneros FC: Tito Braga",
       plataforma: "Facebook",
       url: "https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/685771447713240",
     },
     {
       id: 4,
-      titulo: "Universidad de teología: Harvest Christian University/ Amos Sosa",
+      titulo:
+        "Universidad de teología: Harvest Christian University/ Amos Sosa",
       plataforma: "Facebook",
       url: "https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/2865487970317556",
     },
@@ -390,8 +392,9 @@ export default function CapacitacionServicio() {
             <h2>Capacitaciónes y Servicio en comunidad</h2>
 
             <p>
-              Conoce sobre las capacitaciones y actividades realizadas junto a la comunidad 2220,
-              un gran tiempo sirviendo a Dios, en las diferentes áreas que propuso en nuestros corazones.
+              Conoce sobre las capacitaciones y actividades realizadas junto a
+              la comunidad 2220, un gran tiempo sirviendo a Dios, en las
+              diferentes áreas que propuso en nuestros corazones.
             </p>
           </div>
 

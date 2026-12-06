@@ -87,8 +87,7 @@ export default function FormacionTeologica() {
     },
     {
       id: 4,
-      titulo:
-        "INTRODUCCIÓN A LA TEOLOGÍA SISTEMÁTICA-FT/ Asaf O´higgins C",
+      titulo: "INTRODUCCIÓN A LA TEOLOGÍA SISTEMÁTICA-FT/ Asaf O´higgins C",
       plataforma: "YouTube",
       url: "https://www.youtube.com/embed/YQz6kHS-8Hw",
     },
@@ -122,19 +121,17 @@ export default function FormacionTeologica() {
     },
     {
       id: 9,
-      titulo:
-        " ¿Hermenéutica Misional?/ Robin Rodríguez P.",
+      titulo: " ¿Hermenéutica Misional?/ Robin Rodríguez P.",
       plataforma: "YouTube",
       url: "https://www.youtube.com/embed/JQ8E4aVGs_0",
     },
     {
       id: 10,
-      titulo:
-        " Salvación :Gracia y Buenas Obras/ Misionero Esteban Johnson",
+      titulo: " Salvación :Gracia y Buenas Obras/ Misionero Esteban Johnson",
       plataforma: "YouTube",
       url: "https://www.youtube.com/embed/pwgjOAQzKKs",
     },
- 
+
     /*
     {
       id: #,
@@ -409,13 +406,12 @@ export default function FormacionTeologica() {
             ))}
           </div>
         </section>
-
+        
         {/* TARJETAS */}
         <br></br>
         <div className="formacion-tarjetas">
           <article className="formacion-tarjeta">
             <div className="formacion-numero">01</div>
-            
 
             <h2>Estudios bíblicos</h2>
 
