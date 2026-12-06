@@ -118,6 +118,35 @@ export default function CapacitacionServicio() {
     },
   ];
 
+  const videosCapacitacion_servicio = [
+    {
+      id: 1,
+      titulo:
+        "Teen Missions- Misiones para adolescentes/ Misionero Esteban Rodríguez",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/aOpsXeNGHNc",
+    },
+    {
+      id: 2,
+      titulo:
+        "¿Redes sociales para la expansión del evangelio?- Edificatura/Angelis Gil",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/96Am7CK3LgE",
+    },
+    {
+      id: 3,
+      titulo: "Organizacion Misionera: Sport Friends y Misioneros FC: Tito Braga",
+      plataforma: "Facebook",
+      url: "https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/685771447713240",
+    },
+    {
+      id: 4,
+      titulo: "Universidad de teología: Harvest Christian University/ Amos Sosa",
+      plataforma: "Facebook",
+      url: "https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/2865487970317556",
+    },
+  ];
+
   // ESTADO DE LA FOTOGRAFÍA
 
   const [fotoActualCYS, setFotoActualCYS] = useState(0);
@@ -351,11 +380,55 @@ export default function CapacitacionServicio() {
         </section>
 
         {/* =====================================
+                SECCIÓN DE VIDEOS
+           ===================================== */}
+
+        <section className="cys-videos" id="cys-videos">
+          <div className="cys-videos-encabezado">
+            <span>TALLERES VIRTUALES</span>
+
+            <h2>Capacitaciónes y Servicio en comunidad</h2>
+
+            <p>
+              Conoce sobre las capacitaciones y actividades realizadas junto a la comunidad 2220,
+              un gran tiempo sirviendo a Dios, en las diferentes áreas que propuso en nuestros corazones.
+            </p>
+          </div>
+
+          <div className="cys-videos-grid">
+            {videosCapacitacion_servicio.map((video) => (
+              <article className="cys-video-card" key={video.id}>
+                <div className="cys-video-reproductor">
+                  <iframe
+                    src={video.url}
+                    title={video.titulo}
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write;
+            encrypted-media; gyroscope; picture-in-picture;
+            web-share"
+                    allowFullScreen
+                  />
+                </div>
+
+                <div className="cys-video-contenido">
+                  <span className="cys-video-plataforma">
+                    {video.plataforma}
+                  </span>
+
+                  <h3>{video.titulo}</h3>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* =====================================
             ÁREAS DE CAPACITACIÓN Y SERVICIO
         ===================================== */}
 
         <div className="cys-areas">
           <div className="cys-areas-encabezado">
+            <br></br>
             <span className="cys-subtitulo">SÉ PARTE DEL CAMBIO</span>
 
             <h2>Crece para servir</h2>

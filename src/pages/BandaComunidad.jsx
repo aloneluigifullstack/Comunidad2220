@@ -9,6 +9,36 @@ export default function BandaComunidad() {
   const fondoPrincipal = `${baseUrl}images/comunidad1.jpg`;
   const fondoMusica = `${baseUrl}images/comunidad2.jpg`;
 
+
+  const videosbandacomunidad = [
+    {
+      id: 1,
+      titulo:
+        "Canción en el evangelio de Dios- Ivan Rodríguez y Josué Ramirez",
+      plataforma: "YouTube",
+      url: "https://www.youtube.com/embed/1BR9x6rNlWA",
+    },
+    {
+      id: 2,
+      titulo: "Cover Otro Color- Puerto Seguro/ Banda Comunidad",
+      plataforma: "Facebook",
+      url: "https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/1183270905626132",
+    },
+    {
+      id: 3,
+      titulo: "Si tu presencia conmigo no va- Oasis Ministry/ Ivan Rodríguez y Johana R.",
+      plataforma: "Facebook",
+      url: "https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/307416002246212",
+    },
+    {
+      id: 4,
+      titulo: "Samuel del Castillo- canción propia.",
+      plataforma: "Facebook",
+      url: "https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/1150730576581287",
+    },
+  ];
+
+
   return (
     <main className="pagina-interna pagina-banda">
       {/* HERO CON FONDO PARALLAX */}
@@ -130,6 +160,49 @@ export default function BandaComunidad() {
           </a>
         </article>
       </section>
+      <br></br>
+      {/* =====================================
+          SECCIÓN DE VIDEOS
+           ===================================== */}
+
+        <section className="bc-videos" id="bc-videos">
+          <div className="bc-videos-encabezado">
+            <span>MUSICA-ALABANZAS</span>
+
+            <h2>Canciones y Musica cristiana</h2>
+
+            <p>
+              Conoce sobre nuestras canciones, covers, alabanzas para la gloria de Dios.
+            </p>
+          </div>
+
+          <div className="bc-videos-grid">
+            {videosbandacomunidad.map((video) => (
+              <article className="bc-video-card" key={video.id}>
+                <div className="bc-video-reproductor">
+                  <iframe
+                    src={video.url}
+                    title={video.titulo}
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write;
+            encrypted-media; gyroscope; picture-in-picture;
+            web-share"
+                    allowFullScreen
+                  />
+                </div>
+
+                <div className="bc-video-contenido">
+                  <span className="bc-video-plataforma">
+                    {video.plataforma}
+                  </span>
+
+                  <h3>{video.titulo}</h3>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+        <br></br>
       <Section2 />
     </main>
   );

@@ -411,10 +411,11 @@ export default function FormacionTeologica() {
         </section>
 
         {/* TARJETAS */}
-
+        <br></br>
         <div className="formacion-tarjetas">
           <article className="formacion-tarjeta">
             <div className="formacion-numero">01</div>
+            
 
             <h2>Estudios bíblicos</h2>
 
